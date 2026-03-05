@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Sidra Artisan — Where French pastry craft meets Emirati warmth. Specialty café at the Zayed National Museum, Saadiyat Island, Abu Dhabi.">
+  <title>Sidra Artisan — French Taste Meets Emirati Soul · Saadiyat Island, Abu Dhabi</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Lato:ital,wght@0,300;0,400;0,700;1,300;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Great+Vibes&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- ── PAGE TRANSITION OVERLAY ─────────────────── -->
+  <div class="page-overlay" aria-hidden="true"></div>
+
+  <!-- ── FILM GRAIN ──────────────────────────────── -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ── CUSTOM CURSOR ───────────────────────────── -->
+  <div class="cursor" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+
+
+  <!-- ── NAVIGATION ──────────────────────────────── -->
+  <header class="nav" id="nav" role="banner">
+    <div class="nav__backdrop" aria-hidden="true"></div>
+
+    <a href="index.html" class="nav__logo">SIDRA<span class="nav__logo-sub">Artisan</span></a>
+
+    <nav class="nav__links" role="navigation" aria-label="Primary">
+      <a href="menu.html" class="nav__link">Menu</a>
+      <a href="story.html" class="nav__link">Our Story</a>
+      <a href="visit.html" class="nav__link">Visit</a>
+    </nav>
+
+    <a href="visit.html" class="nav__cta">Reserve a Table</a>
+
+    <button class="nav__hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <!-- ── MOBILE MENU ──────────────────────────────── -->
+  <nav class="nav__mobile" id="mobileMenu" aria-label="Mobile navigation">
+    <a href="menu.html" class="nav__mobile-link">Menu</a>
+    <a href="story.html" class="nav__mobile-link">Our Story</a>
+    <a href="visit.html" class="nav__mobile-link">Visit</a>
+    <a href="visit.html" class="nav__mobile-link">Reserve</a>
+    <p class="nav__mobile-sub">Open daily · Saadiyat Island, Abu Dhabi</p>
+  </nav>
+
+
+  <main>
+
+    <!-- ══════════════════════════════════════════
+         1. HERO
+    ══════════════════════════════════════════════ -->
+    <section class="hero" id="hero" aria-label="Hero">
+
+      <div class="hero__bg" aria-hidden="true">
+        <img src="hero.jpg" alt="Sidra Artisan signature croissants — golden, flaky, handmade" fetchpriority="high">
+        <div class="hero__scrim"></div>
+      </div>
+
+      <span class="hero__arabic" aria-label="Sidra in Arabic">سِدرة</span>
+
+      <div class="hero__content">
+        <span class="hero__eyebrow">Specialty Café · Zayed National Museum · Saadiyat Island, Abu Dhabi</span>
+
+        <h1 class="hero__title">
+          <span class="line"><span class="line-inner">French taste,</span></span>
+          <span class="line"><span class="line-inner"><em>Emirati</em> soul</span></span>
+        </h1>
+
+        <p class="hero__subtitle">
+          Where the art of French pastry meets the warmth of Emirati hospitality — at the Zayed National Museum,
+          Saadiyat Island.
+        </p>
+
+        <div class="hero__actions">
+          <a href="menu.html" class="btn-fill">Explore the Menu</a>
+          <a href="story.html" class="btn-ghost">Our Story <span class="arrow">→</span></a>
+        </div>
+      </div>
+
+      <div class="hero__scroll" aria-hidden="true">
+        <span class="hero__scroll-text">Scroll</span>
+        <div class="hero__scroll-bar"></div>
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════
+         2. MARQUEE
+    ══════════════════════════════════════════════ -->
+    <div class="marquee-section" aria-hidden="true">
+      <div class="marquee-inner">
+        <!-- Chunk 1 -->
+        <div class="marquee-chunk">
+          <span class="marquee-word">Artisan Pastries</span>
+          <span class="marquee-sep"></span>
+          <span class="marquee-word">French Technique</span>
+          <span class="marquee-sep"></span>
+          <span class="marquee-word">Emirati Heritage</span>
+          <span class="marquee-sep"></span>
+          <span class="marquee-word">سِدرة</span>
+          <span class="marquee-sep"></span>
+          <span class="marquee-word">Saadiyat Island</span>
+          <span class="marquee-sep"></span>
+          <span class="marquee-word">Single Origin</span>
+          <span class="marquee-sep"></span>
+          <span class="marquee-word">Hand-crafted</span>
+          <span class="marquee-sep"></span>
+          <span class="marquee-word">Zayed Museum</span>
+          <span class="marquee-sep"></span>
+        </div>
+        <!-- Chunk 2 — identical, for seamless loop -->
+        <div class="marquee-chunk" aria-hidden="true">
+          <span class="marquee-word">Artisan Pastries</span>
+          <span class="marquee-sep"></span>
+          <span class="marquee-word">French Technique</span>
+          <span class="marquee-sep"></span>
+          <span class="marquee-word">Emirati Heritage</span>
+          <span class="marquee-sep"></span>
+          <span class="marquee-word">سِدرة</span>
+          <span class="marquee-sep"></span>
+          <span class="marquee-word">Saadiyat Island</span>
+          <span class="marquee-sep"></span>
+          <span class="marquee-word">Single Origin</span>
+          <span class="marquee-sep"></span>
+          <span class="marquee-word">Hand-crafted</span>
+          <span class="marquee-sep"></span>
+          <span class="marquee-word">Zayed Museum</span>
+          <span class="marquee-sep"></span>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- ══════════════════════════════════════════
+         3. EDITORIAL INTRO
+    ══════════════════════════════════════════════ -->
+    <section class="intro" data-nav-theme="light" aria-label="Introduction">
+
+      <div class="intro__left">
+        <p class="intro__no">No. 01 — Welcome</p>
+
+        <div class="reveal-wrap">
+          <blockquote class="intro__quote reveal-inner">
+            "The first sip here is a bridge<br>between two worlds."
+          </blockquote>
+        </div>
+
+        <p class="intro__body">
+          Inspired by the Sidr tree, a symbol of generosity and rootedness in the UAE, Sidra Artisan is led by Emirati
+          chef Faisal Al Harmoodi. The cafe offers Emirati fusion baked goods and all-day dining, featuring handmade,
+          sustainably crafted recipes made with seasonal local ingredients.
+        </p>
+
+        <a href="story.html" class="intro__link">Read our story →</a>
+      </div>
+
+      <div class="intro__right">
+        <span class="intro__script" aria-hidden="true">artisan</span>
+        <div class="intro__img-wrap">
+          <img src="section1.jpg" alt="Sidra Artisan specialty coffee with latte art" loading="lazy">
+        </div>
+        <p class="intro__img-caption">Open daily from 9 am · Saadiyat Island</p>
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════
+         4. STACKED SCROLL — THE BREW / THE TABLE / THE SPACE
+    ══════════════════════════════════════════════ -->
+    <section class="stack-section" data-nav-theme="light" aria-label="Our pillars">
+      <div class="stack-wrapper">
+
+        <!-- Card 1: THE BREW -->
+        <article class="stack-card">
+          <div class="stack-card__img-wrap">
+            <img src="Coffee1.jpg" alt="Sidra Artisan specialty coffee — latte art in a ceramic cup" loading="lazy">
+          </div>
+          <div class="stack-card__content">
+            <p class="stack-card__no">01 / 03</p>
+            <span class="stack-card__label">The Brew</span>
+            <h2 class="stack-card__title">Coffee,<br>honestly brewed</h2>
+            <p class="stack-card__body">
+              We source single-origin beans selected for character and story — from Ethiopian highlands to Yemeni
+              terraces. Each cup is prepared with patience, whether pulled as an espresso or carefully filtered for
+              those who want to slow down.
+            </p>
+            <a href="menu.html" class="stack-card__cta">View the coffee menu →</a>
+            <span class="stack-card__corner" aria-hidden="true">01</span>
+          </div>
+        </article>
+
+        <!-- Card 2: THE TABLE -->
+        <article class="stack-card">
+          <div class="stack-card__img-wrap">
+            <img src="Instagram_files/588633895_17862207774541417_3919208093030980131_n.jpg"
+              alt="Sidra Artisan golden flaky croissants — baked fresh daily" loading="lazy">
+          </div>
+          <div class="stack-card__content">
+            <p class="stack-card__no">02 / 03</p>
+            <span class="stack-card__label">The Table</span>
+            <h2 class="stack-card__title">Pastry<br><em>done right</em></h2>
+            <p class="stack-card__body">
+              We bake our croissants through a 72-hour lamination process, using French butter and time-honoured
+              technique. Every tart, kouign-amann, and morning bun is crafted before you arrive — because real pastry
+              can't be rushed.
+            </p>
+            <a href="menu.html" class="stack-card__cta">See what's on today →</a>
+            <span class="stack-card__corner" aria-hidden="true">02</span>
+          </div>
+        </article>
+
+        <!-- Card 3: THE SPACE -->
+        <article class="stack-card">
+          <div class="stack-card__img-wrap">
+            <img src="Instagram_files/624717068_17869210422541417_7444173920133261063_n.jpg"
+              alt="Sidra Artisan — a refined space at the Zayed National Museum, Saadiyat Island" loading="lazy">
+          </div>
+          <div class="stack-card__content">
+            <p class="stack-card__no">03 / 03</p>
+            <span class="stack-card__label">The Space</span>
+            <h2 class="stack-card__title">A space worth<br><em>lingering in</em></h2>
+            <p class="stack-card__body">
+              Nestled within the Zayed National Museum on Saadiyat Island, our space is designed for pause — natural
+              light, considered materials, and the quiet pleasure of being somewhere truly meaningful. Have an hour or
+              an afternoon; the space will hold you.
+            </p>
+            <a href="visit.html" class="stack-card__cta">Plan your visit →</a>
+            <span class="stack-card__corner" aria-hidden="true">03</span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════
+         5. HORIZONTAL GALLERY
+    ══════════════════════════════════════════════ -->
+    <section class="gallery-section" aria-label="Photo gallery">
+
+      <div class="gallery-header" aria-hidden="true">
+        <span class="gallery-header__label">Gallery</span>
+        <div class="gallery-header__line"></div>
+      </div>
+
+      <!-- Progress bar -->
+      <div class="gallery-progress" aria-hidden="true">
+        <div class="gallery-progress__fill"></div>
+        <span class="gallery-progress__label">01 — 05</span>
+      </div>
+
+      <div class="gallery-track">
+
+        <figure class="gallery-item">
+          <img src="Instagram_files/590166005_17862792390541417_5703702164636937440_n.jpg"
+            alt="Sidra Artisan pastry and coffee spread on a wooden table" loading="lazy">
+          <figcaption class="gallery-item__caption">A spread worth savouring</figcaption>
+          <span class="gallery-item__num">01</span>
+        </figure>
+
+        <figure class="gallery-item">
+          <img src="Instagram_files/591155526_17862792390541417_6529761176604850449_n.jpg"
+            alt="Sidra Artisan specialty coffee with beautiful latte art" loading="lazy">
+          <figcaption class="gallery-item__caption">Craft in every pour</figcaption>
+          <span class="gallery-item__num">02</span>
+        </figure>
+
+        <figure class="gallery-item">
+          <img src="Instagram_files/587805017_17862207291541417_1956288901539542680_n.jpg"
+            alt="Sidra Artisan croissants — French pastry mastery" loading="lazy">
+          <figcaption class="gallery-item__caption">The croissant, perfected</figcaption>
+          <span class="gallery-item__num">03</span>
+        </figure>
+
+        <figure class="gallery-item">
+          <img src="Instagram_files/621999642_17869100709541417_4218165797946000100_n.jpg"
+            alt="Sidra Artisan — Zayed National Museum tablescape with silver dallah" loading="lazy">
+          <figcaption class="gallery-item__caption">Where heritage meets hospitality</figcaption>
+          <span class="gallery-item__num">04</span>
+        </figure>
+
+        <figure class="gallery-item">
+          <img src="Instagram_files/591483013_17863031289541417_9120665162887706296_n.jpg"
+            alt="Sidra Artisan signature olive green packaging boxes" loading="lazy">
+          <figcaption class="gallery-item__caption">Designed with intention</figcaption>
+          <span class="gallery-item__num">05</span>
+        </figure>
+
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════
+         6. STATS BAR
+    ══════════════════════════════════════════════ -->
+    <div class="stats-bar" aria-label="About us in numbers">
+      <div class="stat">
+        <span class="stat__number">Est.<br>2024</span>
+        <span class="stat__label">Born on<br>Saadiyat Island</span>
+      </div>
+      <div class="stat">
+        <span class="stat__number">French<br>Recipes</span>
+        <span class="stat__label">Crafted with<br>European precision</span>
+      </div>
+      <div class="stat">
+        <span class="stat__number">Emirati<br>Soul</span>
+        <span class="stat__label">Rooted in<br>local heritage</span>
+      </div>
+      <div class="stat">
+        <span class="stat__number" data-count="100" data-suffix="%">100%</span>
+        <span class="stat__label">Baked<br>in-house daily</span>
+      </div>
+    </div>
+
+
+    <!-- ══════════════════════════════════════════
+         8. STORY EXCERPT (DARK)
+    ══════════════════════════════════════════════ -->
+    <section class="story-excerpt" aria-label="About us excerpt">
+      <div class="story-excerpt__watermark" aria-hidden="true">
+        <span class="story-excerpt__watermark-text">SIDRA</span>
+      </div>
+
+      <div class="story-excerpt__inner">
+        <span class="story-excerpt__label">Our Story</span>
+
+        <blockquote class="story-excerpt__quote">
+          "We believe in the power of a perfect croissant —<br>
+          made with French precision, served with<br>
+          Emirati generosity."
+        </blockquote>
+
+        <p class="story-excerpt__attr">— Sidra Artisan, on why this place exists</p>
+
+        <a href="story.html" class="story-excerpt__cta">
+          Read the full story →
+        </a>
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════
+         9. HOURS & LOCATION
+    ══════════════════════════════════════════════ -->
+    <section class="hours-location" data-nav-theme="light" aria-label="Hours and location">
+
+      <div class="hours-location__left">
+        <span class="section-label">Opening Hours</span>
+        <h2 class="hl-title">Come find<br>us here</h2>
+
+        <ul class="hours-list" role="list">
+          <li class="hours-row">
+            <span class="hours-row__day">Monday – Thursday</span>
+            <span class="hours-row__time">9:00 am – 9:00 pm</span>
+          </li>
+          <li class="hours-row">
+            <span class="hours-row__day">Friday</span>
+            <span class="hours-row__time">1:00 pm – 10:00 pm</span>
+          </li>
+          <li class="hours-row">
+            <span class="hours-row__day">Saturday – Sunday</span>
+            <span class="hours-row__time">9:00 am – 10:00 pm</span>
+          </li>
+          <li class="hours-row">
+            <span class="hours-row__day">Ramadan Hours</span>
+            <span class="hours-row__time">Adjusted — follow @sidraartisan</span>
+          </li>
+        </ul>
+
+        <a href="visit.html" class="intro__link">Get directions →</a>
+      </div>
+
+      <div class="hours-location__right">
+        <span class="section-label">Find Us</span>
+        <h2 class="hl-title">Where to<br>visit us</h2>
+
+        <div class="location-block">
+          <span class="location-block__label">Address</span>
+          <p class="location-block__name">Sidra Artisan — Saadiyat Island</p>
+          <p class="location-block__addr">
+            Zayed National Museum<br>
+            Saadiyat Island, Abu Dhabi<br>
+            United Arab Emirates
+          </p>
+          <a href="tel:+97125555555" class="location-block__phone">+971 2 555 5555</a>
+          <a href="mailto:hello@sidraartisan.ae" class="location-block__email">hello@sidraartisan.ae</a>
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- ══════════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+
+    <span class="footer__bg-name" aria-hidden="true">Sidra Artisan</span>
+
+    <div class="footer__inner">
+
+      <div class="footer__top">
+        <p class="footer__name">Sidra Artisan</p>
+        <p class="footer__tagline">Specialty Coffee · Seasonal Food · Dubai & Abu Dhabi</p>
+      </div>
+
+      <div class="footer__cols">
+
+        <div>
+          <span class="footer__col-head">Navigate</span>
+          <a href="index.html" class="footer__nav-item">Home</a>
+          <a href="menu.html" class="footer__nav-item">Menu</a>
+          <a href="story.html" class="footer__nav-item">Our Story</a>
+          <a href="visit.html" class="footer__nav-item">Visit</a>
+          <a href="visit.html" class="footer__nav-item">Reserve a Table</a>
+        </div>
+
+        <div>
+          <span class="footer__col-head">Contact</span>
+          <span class="footer__info-line">Zayed National Museum, Saadiyat Island</span>
+          <span class="footer__info-line">Abu Dhabi, United Arab Emirates</span>
+          <a href="tel:+97125555555" class="footer__info-line">+971 2 555 5555</a>
+          <a href="mailto:hello@sidraartisan.ae" class="footer__info-line">hello@sidraartisan.ae</a>
+        </div>
+
+        <div>
+          <span class="footer__col-head">Hours</span>
+          <p class="footer__hours-line">Mon – Thu · 9 am – 9 pm</p>
+          <p class="footer__hours-line">Friday · 1 pm – 10 pm</p>
+          <p class="footer__hours-line">Sat – Sun · 9 am – 10 pm</p>
+          <p class="footer__hours-line" style="margin-top:1rem;font-style:italic;opacity:0.25;">Ramadan hours adjusted
+          </p>
+        </div>
+
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copy">© 2025 Sidra Artisan. All rights reserved.</p>
+
+        <div class="footer__social">
+          <a href="https://www.instagram.com/sidraartisan" class="footer__social-link" target="_blank"
+            rel="noopener">Instagram</a>
+          <a href="#" class="footer__social-link" target="_blank" rel="noopener">Google Maps</a>
+          <a href="#" class="footer__social-link" target="_blank" rel="noopener">TikTok</a>
+        </div>
+
+        <div class="footer__legal">
+          <a href="#" class="footer__legal-link">Privacy</a>
+          <a href="#" class="footer__legal-link">Terms</a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+
+  <!-- ── SCRIPTS ──────────────────────────────── -->
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="js/main.js"></script>
+
+</body>
+
+</html>

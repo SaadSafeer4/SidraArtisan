@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Visit Sidra Artisan at the Zayed National Museum, Saadiyat Island, Abu Dhabi. Find our hours, location, and reserve a table.">
+  <title>Visit — Sidra Artisan</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Lato:ital,wght@0,300;0,400;0,700;1,300;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Great+Vibes&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    /* Additional visit-page styles */
+    .events-section {
+      background: var(--espresso);
+      padding: clamp(5rem, 10vw, 10rem) clamp(2rem, 5vw, 4.5rem);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: clamp(4rem, 8vw, 9rem);
+      align-items: center;
+    }
+
+    .events-section__img {
+      overflow: hidden;
+      aspect-ratio: 4/3;
+      position: relative;
+    }
+
+    .events-section__img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.9s var(--ease);
+    }
+
+    .events-section__img:hover img {
+      transform: scale(1.04);
+    }
+
+    .events-section__label {
+      font-size: 0.65rem;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--terra);
+      display: block;
+      margin-bottom: 1.5rem;
+    }
+
+    .events-section__title {
+      font-size: clamp(2rem, 4vw, 3.5rem);
+      font-weight: 300;
+      color: var(--cream);
+      margin-bottom: 1.5rem;
+      line-height: 1.1;
+    }
+
+    .events-section__body {
+      font-size: 0.95rem;
+      color: var(--cream);
+      opacity: 0.5;
+      line-height: 1.85;
+      max-width: 40ch;
+      margin-bottom: 2.5rem;
+    }
+
+    .events-section__cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      font-size: 0.7rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--cream);
+      opacity: 0.5;
+      transition: opacity 0.3s, gap 0.3s;
+    }
+
+    .events-section__cta:hover {
+      opacity: 1;
+      gap: 1.3rem;
+    }
+
+    @media (max-width: 900px) {
+      .events-section {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="page-overlay" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+
+
+  <!-- ── NAVIGATION ──────────────────────────────── -->
+  <header class="nav" id="nav" role="banner">
+    <div class="nav__backdrop" aria-hidden="true"></div>
+    <a href="index.html" class="nav__logo">SIDRA<span class="nav__logo-sub">Artisan</span></a>
+    <nav class="nav__links" role="navigation" aria-label="Primary">
+      <a href="menu.html" class="nav__link">Menu</a>
+      <a href="story.html" class="nav__link">Our Story</a>
+      <a href="visit.html" class="nav__link">Visit</a>
+    </nav>
+    <a href="visit.html" class="nav__cta">Reserve a Table</a>
+    <button class="nav__hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <nav class="nav__mobile" id="mobileMenu" aria-label="Mobile navigation">
+    <a href="menu.html" class="nav__mobile-link">Menu</a>
+    <a href="story.html" class="nav__mobile-link">Our Story</a>
+    <a href="visit.html" class="nav__mobile-link">Visit</a>
+    <a href="visit.html" class="nav__mobile-link">Reserve</a>
+    <p class="nav__mobile-sub">Open daily · Saadiyat Island, Abu Dhabi</p>
+  </nav>
+
+
+  <main>
+
+    <!-- ══════════════════════════════════════════
+         PAGE HERO
+    ══════════════════════════════════════════════ -->
+    <div class="page-hero" style="height:60vh;" aria-label="Visit page header">
+      <div class="page-hero__bg">
+        <img src="Instagram_files/621999642_17869100709541417_4218165797946000100_n.jpg"
+          alt="Sidra Artisan — Zayed National Museum tablescape with traditional dallah" fetchpriority="high">
+      </div>
+      <div class="page-hero__scrim" aria-hidden="true"></div>
+      <div class="page-hero__content">
+        <span class="page-hero__eyebrow">Saadiyat Island, Abu Dhabi</span>
+        <h1 class="page-hero__title">Visit</h1>
+        <p class="page-hero__sub">Find us at the Zayed National Museum — where culture, craft and coffee meet.</p>
+      </div>
+    </div>
+
+
+    <!-- ══════════════════════════════════════════
+         MAP — DUBAI
+    ══════════════════════════════════════════════ -->
+    <div class="visit-map" aria-label="Map — Saadiyat Island location">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d7259.255467258543!2d54.404962399999995!3d24.5329606!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5e67006ddbc7f9%3A0xcb5627415dda1745!2sSidra!5e0!3m2!1sen!2sae!4v1772461034409!5m2!1sen!2sae"
+        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+
+
+    <!-- ══════════════════════════════════════════
+         VISIT INFO + CONTACT FORM
+    ══════════════════════════════════════════════ -->
+    <div class="visit-body" data-nav-theme="light">
+
+      <!-- Info column -->
+      <div class="visit-info" data-nav-theme="light">
+        <span class="section-label">Where to find us</span>
+
+        <h2 class="hl-title" style="margin-bottom:3rem;">Locations &amp;<br>Hours</h2>
+
+        <!-- Saadiyat Island -->
+        <div class="location-block" style="margin-bottom:3rem;">
+          <span class="location-block__label">Saadiyat Island, Abu Dhabi</span>
+          <p class="location-block__name">Sidra Artisan — Zayed National Museum</p>
+          <p class="location-block__addr">
+            Zayed National Museum<br>
+            Saadiyat Island<br>
+            Abu Dhabi, United Arab Emirates
+          </p>
+          <a href="tel:+97125555555" class="location-block__phone">+971 2 555 5555</a>
+          <a href="mailto:hello@sidraartisan.ae" class="location-block__email">hello@sidraartisan.ae</a>
+        </div>
+
+        <!-- Hours -->
+        <span class="section-label" style="margin-top:2rem;display:block;">Opening Hours</span>
+        <ul class="hours-list" role="list" style="margin-top:1.5rem;">
+          <li class="hours-row">
+            <span class="hours-row__day">Monday – Thursday</span>
+            <span class="hours-row__time">9:00 am – 9:00 pm</span>
+          </li>
+          <li class="hours-row">
+            <span class="hours-row__day">Friday</span>
+            <span class="hours-row__time">1:00 pm – 10:00 pm</span>
+          </li>
+          <li class="hours-row">
+            <span class="hours-row__day">Saturday – Sunday</span>
+            <span class="hours-row__time">9:00 am – 10:00 pm</span>
+          </li>
+          <li class="hours-row">
+            <span class="hours-row__day">Public Holidays</span>
+            <span class="hours-row__time">9:00 am – 10:00 pm</span>
+          </li>
+          <li class="hours-row">
+            <span class="hours-row__day">Ramadan</span>
+            <span class="hours-row__time">Adjusted — follow @sidraartisan</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Form column -->
+      <div class="visit-form-wrap">
+        <h2 class="visit-form-title">Reserve<br><em>a Table</em></h2>
+        <p class="visit-form-sub">For groups of 6 or more, or to enquire about private hire.</p>
+
+        <form action="#" method="POST" novalidate aria-label="Reservation request form">
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="fname">First Name</label>
+              <input class="form-input" type="text" id="fname" name="first_name" autocomplete="given-name" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="lname">Last Name</label>
+              <input class="form-input" type="text" id="lname" name="last_name" autocomplete="family-name" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="email">Email Address</label>
+            <input class="form-input" type="email" id="email" name="email" autocomplete="email" required>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="phone">Phone Number</label>
+            <input class="form-input" type="tel" id="phone" name="phone" autocomplete="tel">
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="date">Preferred Date</label>
+              <input class="form-input" type="date" id="date" name="date" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="guests">Number of Guests</label>
+              <input class="form-input" type="number" id="guests" name="guests" min="2" max="50" placeholder="6">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="location">Location</label>
+            <select class="form-select" id="location" name="location">
+              <option value="">Select a location</option>
+              <option value="saadiyat">Sidra Artisan — Saadiyat Island, Abu Dhabi</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="message">Occasion or Special Requests</label>
+            <textarea class="form-textarea" id="message" name="message"
+              placeholder="Tell us anything we should know..."></textarea>
+          </div>
+
+          <button type="submit" class="form-submit">Send Enquiry</button>
+
+          <p style="font-size:0.72rem;color:var(--mist);margin-top:1.25rem;line-height:1.6;">
+            We'll confirm your reservation within 24 hours. For same-day requests, please call us directly.
+          </p>
+        </form>
+      </div>
+
+    </div>
+
+
+    <!-- ══════════════════════════════════════════
+         MAP — ABU DHABI
+    ══════════════════════════════════════════════ -->
+    <!-- Second map section removed — Sidra Artisan has one location at the Zayed National Museum, Saadiyat Island -->
+
+
+    <!-- ══════════════════════════════════════════
+         PRIVATE EVENTS
+    ══════════════════════════════════════════════ -->
+    <section class="events-section" aria-label="Private events">
+      <div class="events-section__img">
+        <img src="Instagram_files/623923909_17869464489541417_5601331490245478512_n.jpg"
+          alt="Sidra Artisan — special occasion setup at the Zayed National Museum" loading="lazy">
+      </div>
+      <div>
+        <span class="events-section__label">Private &amp; Group Hire</span>
+        <h2 class="events-section__title">A museum space,<br><em>made for your moment</em></h2>
+        <p class="events-section__body">
+          Set within the Zayed National Museum during select hours, Sidra Artisan is available for private events —
+          corporate mornings, brand activations, cultural gatherings, and intimate celebrations. We curate every detail.
+        </p>
+        <p class="events-section__body" style="margin-top:1rem;">
+          Share your vision and we’ll build the experience around it.
+        </p>
+        <a href="mailto:events@sidraartisan.ae" class="events-section__cta">
+          Email us about events →
+        </a>
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════
+         SOCIAL / INSTAGRAM TEASER
+    ══════════════════════════════════════════════ -->
+    <section style="background:var(--parchment);padding:clamp(4rem,8vw,8rem) clamp(2rem,5vw,4.5rem);text-align:center;"
+      aria-label="Follow us">
+      <span class="section-label" style="display:block;margin-bottom:1rem;">Follow the day-to-day</span>
+      <h2
+        style="font-family:var(--f-display);font-size:clamp(2rem,4vw,3.5rem);font-weight:300;color:var(--espresso);margin-bottom:1rem;line-height:1.1;">
+        @sidraartisan.ae
+      </h2>
+      <p
+        style="font-size:0.9rem;color:var(--mist);font-style:italic;margin-bottom:2.5rem;max-width:40ch;margin-left:auto;margin-right:auto;">
+        New pastries, daily specials, the occasional croissant close-up and everything in between.
+      </p>
+      <a href="https://www.instagram.com/sidraartisan" target="_blank" rel="noopener" class="btn-fill">Follow on
+        Instagram</a>
+    </section>
+
+  </main>
+
+
+  <!-- ── FOOTER ───────────────────────────────── -->
+  <footer class="footer" role="contentinfo">
+    <span class="footer__bg-name" aria-hidden="true">SIDRA</span>
+    <div class="footer__inner">
+      <div class="footer__top">
+        <p class="footer__name">Sidra Artisan</p>
+        <p class="footer__tagline">French Taste · Emirati Soul · Saadiyat Island, Abu Dhabi</p>
+      </div>
+      <div class="footer__cols">
+        <div>
+          <span class="footer__col-head">Navigate</span>
+          <a href="index.html" class="footer__nav-item">Home</a>
+          <a href="menu.html" class="footer__nav-item">Menu</a>
+          <a href="story.html" class="footer__nav-item">Our Story</a>
+          <a href="visit.html" class="footer__nav-item">Visit</a>
+        </div>
+        <div>
+          <span class="footer__col-head">Contact</span>
+          <span class="footer__info-line">Zayed National Museum, Saadiyat Island</span>
+          <span class="footer__info-line">Abu Dhabi, United Arab Emirates</span>
+          <a href="tel:+97125555555" class="footer__info-line">+971 2 555 5555</a>
+          <a href="mailto:hello@sidraartisan.ae" class="footer__info-line">hello@sidraartisan.ae</a>
+        </div>
+        <div>
+          <span class="footer__col-head">Hours</span>
+          <p class="footer__hours-line">Mon – Thu · 9 am – 9 pm</p>
+          <p class="footer__hours-line">Friday · 1 pm – 10 pm</p>
+          <p class="footer__hours-line">Sat – Sun · 9 am – 10 pm</p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copy">© 2025 Sidra Artisan. All rights reserved.</p>
+        <div class="footer__social">
+          <a href="https://www.instagram.com/sidraartisan" class="footer__social-link" target="_blank"
+            rel="noopener">Instagram</a>
+          <a href="#" class="footer__social-link" target="_blank" rel="noopener">TikTok</a>
+          <a href="#" class="footer__social-link" target="_blank" rel="noopener">Google Maps</a>
+        </div>
+        <div class="footer__legal">
+          <a href="#" class="footer__legal-link">Privacy</a>
+          <a href="#" class="footer__legal-link">Terms</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>

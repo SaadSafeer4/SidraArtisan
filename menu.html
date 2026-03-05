@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Sidra Artisan menu — specialty coffee, French pastry, and Emirati-inspired bites at the Zayed National Museum, Saadiyat Island, Abu Dhabi.">
+  <title>Menu — Sidra Artisan</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Lato:ital,wght@0,300;0,400;0,700;1,300;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Great+Vibes&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <div class="page-overlay" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+
+
+  <!-- ── NAVIGATION ──────────────────────────────── -->
+  <header class="nav" id="nav" role="banner">
+    <div class="nav__backdrop" aria-hidden="true"></div>
+    <a href="index.html" class="nav__logo">SIDRA<span class="nav__logo-sub">Artisan</span></a>
+    <nav class="nav__links" role="navigation" aria-label="Primary">
+      <a href="menu.html" class="nav__link">Menu</a>
+      <a href="story.html" class="nav__link">Our Story</a>
+      <a href="visit.html" class="nav__link">Visit</a>
+    </nav>
+    <a href="visit.html" class="nav__cta">Reserve a Table</a>
+    <button class="nav__hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <nav class="nav__mobile" id="mobileMenu" aria-label="Mobile navigation">
+    <a href="menu.html" class="nav__mobile-link">Menu</a>
+    <a href="story.html" class="nav__mobile-link">Our Story</a>
+    <a href="visit.html" class="nav__mobile-link">Visit</a>
+    <a href="visit.html" class="nav__mobile-link">Reserve</a>
+    <p class="nav__mobile-sub">Open daily · Saadiyat Island, Abu Dhabi</p>
+  </nav>
+
+
+  <main>
+
+    <!-- ══════════════════════════════════════════
+         PAGE HERO
+    ══════════════════════════════════════════════ -->
+    <div class="page-hero" aria-label="Menu page header">
+      <div class="page-hero__bg">
+        <img src="Instagram_files/590166005_17862792390541417_5703702164636937440_n.jpg"
+          alt="Sidra Artisan pastry and coffee spread — French pastry mastery meets Emirati hospitality"
+          fetchpriority="high">
+      </div>
+      <div class="page-hero__scrim" aria-hidden="true"></div>
+      <div class="page-hero__content">
+        <span class="page-hero__eyebrow">French Taste · Emirati Soul</span>
+        <h1 class="page-hero__title">The Menu</h1>
+        <p class="page-hero__sub">Seasonal pastries, honest coffee, and Emirati-inspired bites — made fresh every day.
+        </p>
+      </div>
+    </div>
+
+
+    <!-- ══════════════════════════════════════════
+         MARQUEE
+    ══════════════════════════════════════════════ -->
+    <div class="marquee-section" aria-hidden="true">
+      <div class="marquee-inner">
+        <div class="marquee-chunk">
+          <span class="marquee-word">Espresso</span><span class="marquee-sep"></span>
+          <span class="marquee-word">Pour Over</span><span class="marquee-sep"></span>
+          <span class="marquee-word">Cold Brew</span><span class="marquee-sep"></span>
+          <span class="marquee-word">Saffron Latte</span><span class="marquee-sep"></span>
+          <span class="marquee-word">Date Milk</span><span class="marquee-sep"></span>
+          <span class="marquee-word">Seasonal Pastries</span><span class="marquee-sep"></span>
+          <span class="marquee-word">All-Day Breakfast</span><span class="marquee-sep"></span>
+          <span class="marquee-word">Brunch</span><span class="marquee-sep"></span>
+          <span class="marquee-word">قهوة</span><span class="marquee-sep"></span>
+        </div>
+        <div class="marquee-chunk" aria-hidden="true">
+          <span class="marquee-word">Espresso</span><span class="marquee-sep"></span>
+          <span class="marquee-word">Pour Over</span><span class="marquee-sep"></span>
+          <span class="marquee-word">Cold Brew</span><span class="marquee-sep"></span>
+          <span class="marquee-word">Saffron Latte</span><span class="marquee-sep"></span>
+          <span class="marquee-word">Date Milk</span><span class="marquee-sep"></span>
+          <span class="marquee-word">Seasonal Pastries</span><span class="marquee-sep"></span>
+          <span class="marquee-word">All-Day Breakfast</span><span class="marquee-sep"></span>
+          <span class="marquee-word">Brunch</span><span class="marquee-sep"></span>
+          <span class="marquee-word">قهوة</span><span class="marquee-sep"></span>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- ══════════════════════════════════════════
+         ESPRESSO
+    ══════════════════════════════════════════════ -->
+    <section class="menu-section" data-nav-theme="light" aria-label="Espresso drinks">
+      <div class="menu-section__head">
+        <h2 class="menu-section__title">Espresso</h2>
+        <p class="menu-section__note">Our house espresso is a seasonal blend from two origins — medium-dark, sweet and
+          clean.</p>
+      </div>
+
+      <ul class="menu-items" role="list">
+        <li class="menu-item">
+          <div class="menu-item__info">
+            <p class="menu-item__name">Espresso</p>
+            <p class="menu-item__desc">Short, intense, honest</p>
+          </div>
+          <span class="menu-item__price"><span class="menu-currency">AED</span>14</span>
+        </li>
+        <li class="menu-item">
+          <div class="menu-item__info">
+            <p class="menu-item__name">Double Espresso</p>
+            <p class="menu-item__desc">Two shots, side of sparkling water</p>
+          </div>
+          <span class="menu-item__price"><span class="menu-currency">AED</span>18</span>
+        </li>
+        <li class="menu-item">
+          <div class="menu-item__info">
+            <p class="menu-item__name">Cortado</p>
+            <p class="menu-item__desc">Equal parts espresso and warm milk</p>
+          </div>
+          <span class="menu-item__price"><span class="menu-currency">AED</span>20</span>
+        </li>
+        <li class="menu-item">
+          <div class="menu-item__info">
+            <p class="menu-item__name">Flat White</p>
+            <p class="menu-item__desc">Ristretto base, velvety microfoam</p>
+          </div>
+          <span class="menu-item__price"><span class="menu-currency">AED</span>22</span>
+        </li>
+        <li class="menu-item">
+          <div class="menu-item__info">
+            <p class="menu-item__name">Cappuccino</p>
+            <p class="menu-item__desc">Traditional, dry foam on request</p>
+          </div>
+          <span class="menu-item__price"><span class="menu-currency">AED</span>22</span>
+        </li>
+        <li class="menu-item">
+          <div class="menu-item__info">
+            <p class="menu-item__name">Latte</p>
+            <p class="menu-item__desc">Smooth, balanced, never bitter</p>
+          </div>
+          <span class="menu-item__price"><span class="menu-currency">AED</span>24</span>
+        </li>
+        <li class="menu-item">
+          <div class="menu-item__info">
+            <p class="menu-item__name">Americano</p>
+            <p class="menu-item__desc">Long black, café-style</p>
+          </div>
+          <span class="menu-item__price"><span class="menu-currency">AED</span>18</span>
+        </li>
+        <li class="menu-item">
+          <div class="menu-item__info">
+            <p class="menu-item__name">Macchiato</p>
+            <p class="menu-item__desc">Espresso with a touch of foam</p>
+          </div>
+          <span class="menu-item__price"><span class="menu-currency">AED</span>18</span>
+        </li>
+      </ul>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════
+         FILTER & SPECIALTY
+    ══════════════════════════════════════════════ -->
+    <section class="menu-section" data-nav-theme="light" aria-label="Filter and specialty coffee">
+      <div class="menu-section__head">
+        <h2 class="menu-section__title">Filter &amp; Specialty</h2>
+        <p class="menu-section__note">Single-origin coffees brewed to order. Ask your barista about today's offering.
+        </p>
+      </div>
+
+      <ul class="menu-items" role="list">
+        <li class="menu-item">
+          <div class="menu-item__info">
+            <p class="menu-item__name">Pour Over</p>
+            <p class="menu-item__desc">Single origin, brewed to order — ask about today's selection</p>
+          </div>
+          <span class="menu-item__price"><span class="menu-currency">AED</span>28</span>
+        </li>
+        <li class="menu-item">
+          <div class="menu-item__info">
+            <p class="menu-item__name">Cold Brew</p>
+            <p class="menu-item__desc">Steeped 18 hours, rich and clean, served over ice</p>
+          </div>
+          <span class="menu-item__price"><span class="menu-currency">AED</span>26</span>
+        </li>
+        <li class="menu-item">
+          <div class="menu-item__info">
+            <p class="menu-item__name">Saffron Latte</p>
+            <p class="menu-item__desc">Espresso, warm milk, house-made saffron syrup — a Gulf classic</p>
+          </div>
+          <span class="menu-item__price"><span class="menu-currency">AED</span>30</span>
+        </li>
+        <li class="menu-item">
+          <div class="menu-item__info">
+            <p class="menu-item__name">Date Milk Latte</p>
+            <p class="menu-item__desc">Espresso with Medjool date purée, oat milk</p>
+          </div>
+          <span class="menu-item__price"><span class="menu-currency">AED</span>28</span>
+        </li>
+        <li class="menu-item">
+          <div class="menu-item__info">
+            <p class="menu-item__name">Cardamom Espresso</p>
+            <p class="menu-item__desc">Double shot with a whisper of green cardamom</p>
+          </div>
+          <span class="menu-item__price"><span class="menu-currency">AED</span>22</span>
+        </li>
+        <li class="menu-item">
+          <div class="menu-item__info">
+            <p class="menu-item__name">Rose Cold Brew</p>
+            <p class="menu-item__desc">Cold brew, dried rose petals, light honey, iced</p>
+          </div>
+          <span class="menu-item__price"><span class="menu-currency">AED</span>32</span>
+        </li>
+        <li class="menu-item">
+          <div class="menu-item__info">
+            <p class="menu-item__name">Seasonal Latte</p>
+            <p class="menu-item__desc">Changes with the season — ask what's on today</p>
+          </div>
+          <span class="menu-item__price"><span class="menu-currency">AED</span>30</span>
+        </li>
+        <li class="menu-item">
+          <div class="menu-item__info">
+            <p class="menu-item__name">Filter Coffee</p>
+            <p class="menu-item__desc">Batch brew, rotating origin, available all day</p>
+          </div>
+          <span class="menu-item__price"><span class="menu-currency">AED</span>16</span>
+        </li>
+      </ul>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════
+         TEA & BOTANICALS
+    ══════════════════════════════════════════════ -->
+    <section class="menu-section" data-nav-theme="light" aria-label="Tea and botanicals">
+      <div class="menu-section__head">
+        <h2 class="menu-section__title">Tea &amp; Botanicals</h2>
+        <p class="menu-section__note">Loose-leaf and whole-ingredient infusions. No bags.</p>
+      </div>
+
+      <ul class="menu-items" role="list">
+        <li class="menu-item">
+          <div class="menu-item__info">
+            <p class="menu-item__name">Saffron Tea</p>
+            <p class="menu-item__desc">Whole saffron threads, served in a glass pot</p>
+          </div>
+          <span class="menu-item__price"><span class="menu-currency">AED</span>22</span>
+        </li>
+        <li class="menu-item">
+          <div class="menu-item__info">
+            <p class="menu-item__name">Moroccan Mint</p>
+            <p class="menu-item__desc">Fresh mint, Gunpowder green tea, a sliver of sugar</p>
+          </div>
+          <span class="menu-item__price"><span class="menu-currency">AED</span>20</span>
+        </li>
+        <li class="menu-item">
+          <div class="menu-item__info">
+            <p class="menu-item__name">Chamomile &amp; Honey</p>
+            <p class="menu-item__desc">Dried chamomile, raw Sidr honey, warm water</p>
+          </div>
+          <span class="menu-item__price"><span class="menu-currency">AED</span>20</span>
+        </li>
+        <li class="menu-item">
+          <div class="menu-item__info">
+            <p class="menu-item__name">House Blend</p>
+            <p class="menu-item__desc">A daily-changing herbal infusion — ask what's on</p>
+          </div>
+          <span class="menu-item__price"><span class="menu-currency">AED</span>18</span>
+        </li>
+      </ul>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════
+         ALL-DAY BREAKFAST
+    ══════════════════════════════════════════════ -->
+    <section class="menu-section" data-nav-theme="light" aria-label="All-day breakfast">
+      <div class="menu-section__head">
+        <h2 class="menu-section__title">All&#x2011;Day Breakfast</h2>
+        <p class="menu-section__note">We serve breakfast all day because no one should be told it's too late for eggs.
+        </p>
+      </div>
+
+      <ul class="menu-items" role="list">
+        <li class="menu-item">
+          <div class="menu-item__info">
+            <p class="menu-item__name">Shakshuka</p>
+            <p class="menu-item__desc">Slow-cooked tomato, harissa, two eggs, warm bread</p>
+          </div>
+          <span class="menu-item__price"><span class="menu-currency">AED</span>68</span>
+        </li>
+        <li class="menu-item">
+          <div class="menu-item__info">
+            <p class="menu-item__name">Avocado Toast</p>
+            <p class="menu-item__desc">Sourdough, smashed avocado, pomegranate, za'atar</p>
+          </div>
+          <span class="menu-item__price"><span class="menu-currency">AED</span>58</span>
+        </li>
+        <li class="menu-item">
+          <div class="menu-item__info">
+            <p class="menu-item__name">Eggs Benedict</p>
+            <p class="menu-item__desc">House bread, poached eggs, sumac hollandaise</p>
+          </div>
+          <span class="menu-item__price"><span class="menu-currency">AED</span>72</span>
+        </li>
+        <li class="menu-item">
+          <div class="menu-item__info">
+            <p class="menu-item__name">Breakfast Bowl</p>
+            <p class="menu-item__desc">Quinoa, roasted vegetables, soft egg, tahini</p>
+          </div>
+          <span class="menu-item__price"><span class="menu-currency">AED</span>62</span>
+        </li>
+        <li class="menu-item">
+          <div class="menu-item__info">
+            <p class="menu-item__name">Labneh Plate</p>
+            <p class="menu-item__desc">Strained yoghurt, olive oil, herbs, seasonal flatbread</p>
+          </div>
+          <span class="menu-item__price"><span class="menu-currency">AED</span>52</span>
+        </li>
+        <li class="menu-item">
+          <div class="menu-item__info">
+            <p class="menu-item__name">Açaí Bowl</p>
+            <p class="menu-item__desc">Organic açaí, seasonal fruit, house granola, honey</p>
+          </div>
+          <span class="menu-item__price"><span class="menu-currency">AED</span>58</span>
+        </li>
+      </ul>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════
+         PASTRY COUNTER
+    ══════════════════════════════════════════════ -->
+    <section class="menu-section" data-nav-theme="light" aria-label="Pastries">
+      <div class="menu-section__head">
+        <h2 class="menu-section__title">Pastry Counter</h2>
+        <p class="menu-section__note">Baked in-house before dawn, displayed until they're gone.</p>
+      </div>
+
+      <ul class="menu-items" role="list">
+        <li class="menu-item">
+          <div class="menu-item__info">
+            <p class="menu-item__name">Cardamom Croissant</p>
+            <p class="menu-item__desc">Laminated dough, cardamom butter, raw sugar crust</p>
+          </div>
+          <span class="menu-item__price"><span class="menu-currency">AED</span>22</span>
+        </li>
+        <li class="menu-item">
+          <div class="menu-item__info">
+            <p class="menu-item__name">Date &amp; Walnut Loaf</p>
+            <p class="menu-item__desc">Medjool date, toasted walnut, dark cane — dense and sweet</p>
+          </div>
+          <span class="menu-item__price"><span class="menu-currency">AED</span>20</span>
+        </li>
+        <li class="menu-item">
+          <div class="menu-item__info">
+            <p class="menu-item__name">Kouign-amann</p>
+            <p class="menu-item__desc">Caramelised, buttery, slightly salty — the best thing we make</p>
+          </div>
+          <span class="menu-item__price"><span class="menu-currency">AED</span>24</span>
+        </li>
+        <li class="menu-item">
+          <div class="menu-item__info">
+            <p class="menu-item__name">Seasonal Danish</p>
+            <p class="menu-item__desc">Changes with the market — ask what's in season</p>
+          </div>
+          <span class="menu-item__price"><span class="menu-currency">AED</span>22</span>
+        </li>
+        <li class="menu-item">
+          <div class="menu-item__info">
+            <p class="menu-item__name">Pistachio Pain Suisse</p>
+            <p class="menu-item__desc">Custard, pistachio paste, milk chocolate chips</p>
+          </div>
+          <span class="menu-item__price"><span class="menu-currency">AED</span>26</span>
+        </li>
+        <li class="menu-item">
+          <div class="menu-item__info">
+            <p class="menu-item__name">Plain Croissant</p>
+            <p class="menu-item__desc">Classic, laminated, honest</p>
+          </div>
+          <span class="menu-item__price"><span class="menu-currency">AED</span>18</span>
+        </li>
+      </ul>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════
+         SEASONAL NOTICE
+    ══════════════════════════════════════════════ -->
+    <div class="menu-seasonal">
+      <h2 class="menu-seasonal__title">The menu evolves. The craft never does.</h2>
+      <p class="menu-seasonal__body">
+        At Sidra Artisan, our offerings rotate with the season and the inspiration of our kitchen team. Located within
+        the Zayed National Museum on Saadiyat Island, our space — like our menu — honours both heritage and discovery.
+        Follow us on Instagram <strong>@sidraartisan</strong> for what's on this week.
+      </p>
+    </div>
+
+  </main>
+
+
+  <!-- ── FOOTER ───────────────────────────────── -->
+  <footer class="footer" role="contentinfo">
+    <span class="footer__bg-name" aria-hidden="true">[Café Name]</span>
+    <div class="footer__inner">
+      <div class="footer__top">
+        <p class="footer__name">[Café Name]</p>
+        <p class="footer__tagline">Specialty Coffee · Seasonal Food · Dubai & Abu Dhabi</p>
+      </div>
+      <div class="footer__cols">
+        <div>
+          <span class="footer__col-head">Navigate</span>
+          <a href="index.html" class="footer__nav-item">Home</a>
+          <a href="menu.html" class="footer__nav-item">Menu</a>
+          <a href="story.html" class="footer__nav-item">Our Story</a>
+          <a href="visit.html" class="footer__nav-item">Visit</a>
+        </div>
+        <div>
+          <span class="footer__col-head">Contact</span>
+          <span class="footer__info-line">Zayed National Museum, Saadiyat Island</span>
+          <span class="footer__info-line">Abu Dhabi, United Arab Emirates</span>
+          <a href="tel:+97125555555" class="footer__info-line">+971 2 555 5555</a>
+          <a href="mailto:hello@sidraartisan.ae" class="footer__info-line">hello@sidraartisan.ae</a>
+        </div>
+        <div>
+          <span class="footer__col-head">Hours</span>
+          <p class="footer__hours-line">Mon – Thu · 9 am – 9 pm</p>
+          <p class="footer__hours-line">Friday · 1 pm – 10 pm</p>
+          <p class="footer__hours-line">Sat – Sun · 9 am – 10 pm</p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copy">© 2025 Sidra Artisan. All rights reserved.</p>
+        <div class="footer__social">
+          <a href="https://www.instagram.com/sidraartisan" class="footer__social-link" target="_blank"
+            rel="noopener">Instagram</a>
+          <a href="#" class="footer__social-link" target="_blank" rel="noopener">TikTok</a>
+        </div>
+        <div class="footer__legal">
+          <a href="#" class="footer__legal-link">Privacy</a>
+          <a href="#" class="footer__legal-link">Terms</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>
