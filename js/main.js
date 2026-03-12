@@ -3,6 +3,10 @@
    Lenis · GSAP · ScrollTrigger · Interactions
    ============================================================ */
 
+import Lenis from 'lenis'
+import gsap from 'gsap'
+import { ScrollTrigger } from 'gsap/ScrollTrigger'
+
 /* ── 1. LENIS SMOOTH SCROLL ────────────────────────────────── */
 const lenis = new Lenis({
   duration: 1.15,
